@@ -1,0 +1,6 @@
+{
+  "name": "AI Clinic Management System",
+  "description": "Multi-tenant SaaS clinic management and AI WhatsApp receptionist platform with intelligent scheduling, waitlist recovery, reminders, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

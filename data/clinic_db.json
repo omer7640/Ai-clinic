@@ -1,0 +1,2166 @@
+{
+  "subscriptions": [
+    {
+      "id": "plan_starter",
+      "name": "Starter",
+      "targetAudience": "For solo practices",
+      "billingCycle": "monthly",
+      "priceDisplay": "Custom / Free Trial",
+      "maxBranches": 1,
+      "maxDoctors": 2,
+      "maxStaff": 3,
+      "monthlyWhatsAppMessages": 1000,
+      "monthlyAiTurns": 1500,
+      "features": [
+        "AI WhatsApp Receptionist",
+        "Smart Appointment Booking",
+        "24h & 1h Reminders",
+        "Basic Analytics"
+      ]
+    },
+    {
+      "id": "plan_growth",
+      "name": "Growth",
+      "targetAudience": "For multi-doctor clinics",
+      "billingCycle": "monthly",
+      "priceDisplay": "Custom Enterprise",
+      "maxBranches": 5,
+      "maxDoctors": 15,
+      "maxStaff": 20,
+      "monthlyWhatsAppMessages": 10000,
+      "monthlyAiTurns": 15000,
+      "features": [
+        "Everything in Starter",
+        "Multi-Branch Management",
+        "Smart Waitlist Recovery",
+        "Google Calendar Sync",
+        "No-Show Follow-Up Engine",
+        "Human Handover Console"
+      ]
+    },
+    {
+      "id": "plan_enterprise",
+      "name": "Network",
+      "targetAudience": "For clinic groups & hospitals",
+      "billingCycle": "annual",
+      "priceDisplay": "Contract Pricing",
+      "maxBranches": 25,
+      "maxDoctors": 100,
+      "maxStaff": 150,
+      "monthlyWhatsAppMessages": 100000,
+      "monthlyAiTurns": 120000,
+      "features": [
+        "Everything in Growth",
+        "Dedicated n8n Automation",
+        "Audited Support Access",
+        "Priority SLA & Backups",
+        "Custom Role Permissions"
+      ]
+    }
+  ],
+  "platform_settings": {
+    "id": "platform_global",
+    "platformName": "AI Clinic Management System",
+    "supportEmail": "support@aiclinic-platform.example",
+    "allowPublicRegistration": true,
+    "defaultPlanId": "plan_starter",
+    "updatedAt": "2026-12-24T14:54:09.776Z"
+  },
+  "clinics": [
+    {
+      "id": "clinic_crescent",
+      "name": "Crescent Medical Center",
+      "description": "Multi-specialty outpatient clinic offering General Medicine, Dermatology, and Cardiology with automated WhatsApp reception.",
+      "address": "42-B Clifton Boulevard, Block 5",
+      "city": "Karachi",
+      "country": "Pakistan",
+      "phone": "+92 21 3580 4100",
+      "timezone": "Asia/Karachi",
+      "workingDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "workingHours": {
+        "start": "09:00",
+        "end": "18:00"
+      },
+      "status": "active",
+      "onboardingCompleted": true,
+      "onboardingStep": 5,
+      "subscriptionPlanId": "plan_growth",
+      "isDemo": true,
+      "policies": {
+        "cancellationWindowHours": 4,
+        "defaultAppointmentDuration": 30,
+        "minGapMinutes": 5,
+        "bookingBufferMinutes": 10,
+        "maxDailyAppointmentsPerDoctor": 16,
+        "waitlistPriorityRule": "fcfs",
+        "waitlistOfferExpiryMinutes": 45,
+        "remindersEnabled": true,
+        "reminder24hEnabled": true,
+        "reminder1hEnabled": true,
+        "customReminderMinutes": null,
+        "noShowConfirmationLeadHours": 6,
+        "noShowFollowUpHours": 2,
+        "autoReleaseUnconfirmed": false,
+        "supportedLanguages": [
+          "en",
+          "ur",
+          "roman_ur"
+        ],
+        "allowEmergencyHandover": true
+      },
+      "createdAt": "2026-11-09T14:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "clinic_margalla",
+      "name": "Margalla Health Clinic",
+      "description": "Independent family health and pediatrics clinic operating in Sector F-7.",
+      "address": "14 Jinnah Super Market, F-7 Markaz",
+      "city": "Islamabad",
+      "country": "Pakistan",
+      "phone": "+92 51 265 9920",
+      "timezone": "Asia/Karachi",
+      "workingDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "workingHours": {
+        "start": "09:00",
+        "end": "17:00"
+      },
+      "status": "active",
+      "onboardingCompleted": true,
+      "onboardingStep": 5,
+      "subscriptionPlanId": "plan_starter",
+      "isDemo": true,
+      "policies": {
+        "cancellationWindowHours": 6,
+        "defaultAppointmentDuration": 20,
+        "minGapMinutes": 5,
+        "bookingBufferMinutes": 10,
+        "maxDailyAppointmentsPerDoctor": 18,
+        "waitlistPriorityRule": "urgent_first",
+        "waitlistOfferExpiryMinutes": 30,
+        "remindersEnabled": true,
+        "reminder24hEnabled": true,
+        "reminder1hEnabled": true,
+        "customReminderMinutes": 180,
+        "noShowConfirmationLeadHours": 4,
+        "noShowFollowUpHours": 2,
+        "autoReleaseUnconfirmed": true,
+        "supportedLanguages": [
+          "en",
+          "roman_ur"
+        ],
+        "allowEmergencyHandover": true
+      },
+      "createdAt": "2026-12-04T14:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "cln_67c603cbdffc",
+      "name": "shifa clinic",
+      "description": "shifa clinic outpatient clinic workspace.",
+      "address": "57-e",
+      "city": "LAHORE",
+      "country": "Pakistan",
+      "phone": "03004201482",
+      "timezone": "Asia/Karachi",
+      "workingDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "workingHours": {
+        "start": "09:00",
+        "end": "18:00"
+      },
+      "status": "active",
+      "onboardingCompleted": true,
+      "onboardingStep": 4,
+      "subscriptionPlanId": "plan_starter",
+      "isDemo": false,
+      "policies": {
+        "cancellationWindowHours": 4,
+        "defaultAppointmentDuration": 30,
+        "minGapMinutes": 5,
+        "bookingBufferMinutes": 10,
+        "maxDailyAppointmentsPerDoctor": 16,
+        "waitlistPriorityRule": "fcfs",
+        "waitlistOfferExpiryMinutes": 45,
+        "remindersEnabled": true,
+        "reminder24hEnabled": true,
+        "reminder1hEnabled": true,
+        "customReminderMinutes": null,
+        "noShowConfirmationLeadHours": 6,
+        "noShowFollowUpHours": 2,
+        "autoReleaseUnconfirmed": false,
+        "supportedLanguages": [
+          "en",
+          "ur",
+          "roman_ur"
+        ],
+        "allowEmergencyHandover": true
+      },
+      "createdAt": "2026-12-25T11:08:08.477Z",
+      "updatedAt": "2026-12-25T11:08:47.362Z"
+    }
+  ],
+  "branches": [
+    {
+      "id": "branch_cmc_main",
+      "clinicId": "clinic_crescent",
+      "name": "Main Campus",
+      "address": "42-B Clifton Boulevard, Block 5, Karachi",
+      "phone": "+92 21 3580 4100",
+      "timezone": "Asia/Karachi",
+      "workingDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "workingHours": {
+        "start": "09:00",
+        "end": "18:00"
+      },
+      "whatsappNumber": "+92 300 555 0190",
+      "isActive": true,
+      "createdAt": "2026-11-09T14:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "branch_cmc_dha",
+      "clinicId": "clinic_crescent",
+      "name": "DHA Phase 6",
+      "address": "Suite 304, Bukhari Commercial Lane 4, Karachi",
+      "phone": "+92 21 3524 8810",
+      "timezone": "Asia/Karachi",
+      "workingDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "workingHours": {
+        "start": "10:00",
+        "end": "18:00"
+      },
+      "whatsappNumber": "+92 300 555 0191",
+      "isActive": true,
+      "createdAt": "2026-11-24T14:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "branch_mhc_main",
+      "clinicId": "clinic_margalla",
+      "name": "F-7 Markaz Branch",
+      "address": "14 Jinnah Super Market, F-7 Markaz, Islamabad",
+      "phone": "+92 51 265 9920",
+      "timezone": "Asia/Karachi",
+      "workingDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "workingHours": {
+        "start": "09:00",
+        "end": "17:00"
+      },
+      "whatsappNumber": "+92 321 555 0240",
+      "isActive": true,
+      "createdAt": "2026-12-04T14:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "br_44c01ce81f31",
+      "clinicId": "cln_67c603cbdffc",
+      "name": "Main Branch",
+      "address": "",
+      "phone": "03004201482",
+      "timezone": "Asia/Karachi",
+      "workingDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "workingHours": {
+        "start": "09:00",
+        "end": "18:00"
+      },
+      "isActive": true,
+      "createdAt": "2026-12-25T11:08:08.477Z",
+      "updatedAt": "2026-12-25T11:08:08.477Z"
+    }
+  ],
+  "doctors": [
+    {
+      "id": "doc_ahmed",
+      "clinicId": "clinic_crescent",
+      "branchIds": [
+        "branch_cmc_main",
+        "branch_cmc_dha"
+      ],
+      "name": "Dr. Ahmed Khan",
+      "avatarUrl": "/src/assets/images/doctor_ahmed_1798123523620.jpg",
+      "specialization": "General Physician",
+      "description": "MBBS, FCPS Internal Medicine. Focuses on preventive care, diabetes follow-ups, fever management, and routine consultations.",
+      "email": "ahmed.khan@crescentmed.example",
+      "phone": "+92 300 101 2001",
+      "consultationFee": 3000,
+      "currency": "PKR",
+      "appointmentDuration": 30,
+      "maxDailyAppointments": 14,
+      "workingDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "workingHours": {
+        "start": "09:00",
+        "end": "17:00"
+      },
+      "breaks": [
+        {
+          "start": "13:00",
+          "end": "14:00",
+          "label": "Lunch break"
+        }
+      ],
+      "leaveDates": [
+        "2026-12-30"
+      ],
+      "autoReleaseUnconfirmedOverride": null,
+      "googleCalendarConnected": true,
+      "googleCalendarEmail": "dr.ahmed.clinic@gmail.com",
+      "isActive": true,
+      "createdAt": "2026-11-09T14:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "doc_sara",
+      "clinicId": "clinic_crescent",
+      "branchIds": [
+        "branch_cmc_main"
+      ],
+      "name": "Dr. Sara Malik",
+      "avatarUrl": "/src/assets/images/doctor_sara_1798123526732.jpg",
+      "specialization": "Dermatologist",
+      "description": "MBBS, MD Dermatology. Specializes in eczema, acne management, allergy evaluation, and clinical skin procedures.",
+      "email": "sara.malik@crescentmed.example",
+      "phone": "+92 300 101 2002",
+      "consultationFee": 4500,
+      "currency": "PKR",
+      "appointmentDuration": 30,
+      "maxDailyAppointments": 12,
+      "workingDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "workingHours": {
+        "start": "10:00",
+        "end": "18:00"
+      },
+      "breaks": [
+        {
+          "start": "13:30",
+          "end": "14:30",
+          "label": "Midday break"
+        }
+      ],
+      "leaveDates": [],
+      "autoReleaseUnconfirmedOverride": null,
+      "googleCalendarConnected": true,
+      "googleCalendarEmail": "dr.sara.derm@gmail.com",
+      "isActive": true,
+      "createdAt": "2026-11-14T14:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "doc_ali",
+      "clinicId": "clinic_crescent",
+      "branchIds": [
+        "branch_cmc_main",
+        "branch_cmc_dha"
+      ],
+      "name": "Dr. Ali Raza",
+      "avatarUrl": "/src/assets/images/doctor_ali_1798123526207.jpg",
+      "specialization": "Cardiologist",
+      "description": "MBBS, MRCP Cardiology. Outpatient cardiac evaluation, hypertension monitoring, ECG review, and cholesterol management.",
+      "email": "ali.raza@crescentmed.example",
+      "phone": "+92 300 101 2003",
+      "consultationFee": 5500,
+      "currency": "PKR",
+      "appointmentDuration": 45,
+      "maxDailyAppointments": 10,
+      "workingDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "workingHours": {
+        "start": "09:30",
+        "end": "16:30"
+      },
+      "breaks": [
+        {
+          "start": "12:30",
+          "end": "13:30",
+          "label": "Lunch break"
+        }
+      ],
+      "leaveDates": [],
+      "autoReleaseUnconfirmedOverride": false,
+      "googleCalendarConnected": false,
+      "isActive": true,
+      "createdAt": "2026-11-19T14:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "doc_nadia",
+      "clinicId": "clinic_margalla",
+      "branchIds": [
+        "branch_mhc_main"
+      ],
+      "name": "Dr. Nadia Qureshi",
+      "specialization": "Pediatrician",
+      "description": "Child health, vaccination schedules, and developmental consultations.",
+      "email": "nadia@margallahealth.example",
+      "phone": "+92 321 440 1010",
+      "consultationFee": 2800,
+      "currency": "PKR",
+      "appointmentDuration": 20,
+      "maxDailyAppointments": 18,
+      "workingDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "workingHours": {
+        "start": "09:00",
+        "end": "16:00"
+      },
+      "breaks": [
+        {
+          "start": "13:00",
+          "end": "13:30",
+          "label": "Lunch"
+        }
+      ],
+      "leaveDates": [],
+      "autoReleaseUnconfirmedOverride": null,
+      "googleCalendarConnected": true,
+      "googleCalendarEmail": "nadia.margalla@gmail.com",
+      "isActive": true,
+      "createdAt": "2026-12-04T14:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "doc_kamran",
+      "clinicId": "clinic_margalla",
+      "branchIds": [
+        "branch_mhc_main"
+      ],
+      "name": "Dr. Kamran Siddiqui",
+      "specialization": "Family Physician",
+      "description": "Adult primary care, annual checkups, and preventive screenings.",
+      "email": "kamran@margallahealth.example",
+      "phone": "+92 321 440 1011",
+      "consultationFee": 2500,
+      "currency": "PKR",
+      "appointmentDuration": 20,
+      "maxDailyAppointments": 16,
+      "workingDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "workingHours": {
+        "start": "10:00",
+        "end": "17:00"
+      },
+      "breaks": [
+        {
+          "start": "13:00",
+          "end": "14:00",
+          "label": "Break"
+        }
+      ],
+      "leaveDates": [],
+      "autoReleaseUnconfirmedOverride": null,
+      "googleCalendarConnected": false,
+      "isActive": true,
+      "createdAt": "2026-12-06T14:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "doc_59007adba950",
+      "clinicId": "cln_67c603cbdffc",
+      "branchIds": [
+        "br_44c01ce81f31"
+      ],
+      "name": "Dr. Nadia Ali",
+      "specialization": "Pulmonology",
+      "description": "",
+      "email": "",
+      "phone": "",
+      "consultationFee": 3000,
+      "currency": "PKR",
+      "appointmentDuration": 30,
+      "maxDailyAppointments": 14,
+      "workingDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "workingHours": {
+        "start": "09:00",
+        "end": "17:00"
+      },
+      "breaks": [
+        {
+          "start": "13:00",
+          "end": "14:00",
+          "label": "Lunch break"
+        }
+      ],
+      "leaveDates": [],
+      "autoReleaseUnconfirmedOverride": null,
+      "googleCalendarConnected": true,
+      "isActive": true,
+      "createdAt": "2026-12-25T11:21:48.969Z",
+      "updatedAt": "2026-12-25T11:21:48.969Z",
+      "googleCalendarEmail": ""
+    },
+    {
+      "id": "doc_720100552e87",
+      "clinicId": "cln_67c603cbdffc",
+      "branchIds": [
+        "br_44c01ce81f31"
+      ],
+      "name": "Dr. Shazia khalil",
+      "specialization": "nutritionist",
+      "description": "",
+      "email": "",
+      "phone": "",
+      "consultationFee": 3000,
+      "currency": "PKR",
+      "appointmentDuration": 30,
+      "maxDailyAppointments": 14,
+      "workingDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "workingHours": {
+        "start": "15:00",
+        "end": "20:00"
+      },
+      "breaks": [
+        {
+          "start": "13:00",
+          "end": "14:00",
+          "label": "Lunch break"
+        }
+      ],
+      "leaveDates": [],
+      "autoReleaseUnconfirmedOverride": null,
+      "googleCalendarConnected": true,
+      "isActive": true,
+      "createdAt": "2026-12-25T11:28:45.324Z",
+      "updatedAt": "2026-12-25T11:28:45.324Z",
+      "googleCalendarEmail": ""
+    }
+  ],
+  "users": [
+    {
+      "id": "usr_superadmin",
+      "clinicId": null,
+      "name": "Platform Admin",
+      "email": "admin@aiclinic-platform.example",
+      "passwordHash": "",
+      "role": "super_admin",
+      "permissions": [
+        "platform:manage",
+        "clinics:approve",
+        "analytics:platform"
+      ],
+      "isActive": true,
+      "isDemo": true,
+      "emailVerified": true,
+      "createdAt": "2026-10-25T14:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "usr_cmc_owner",
+      "clinicId": "clinic_crescent",
+      "name": "Farhan Sheikh",
+      "email": "owner@crescentmed.example",
+      "passwordHash": "",
+      "role": "clinic_owner",
+      "permissions": [
+        "clinic:all"
+      ],
+      "isActive": true,
+      "isDemo": true,
+      "emailVerified": true,
+      "createdAt": "2026-11-09T14:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "usr_cmc_reception",
+      "clinicId": "clinic_crescent",
+      "branchIds": [
+        "branch_cmc_main"
+      ],
+      "name": "Hina Tariq",
+      "email": "reception@crescentmed.example",
+      "passwordHash": "",
+      "role": "receptionist",
+      "permissions": [
+        "appointments:manage",
+        "patients:manage",
+        "waitlist:manage",
+        "conversations:manage"
+      ],
+      "isActive": true,
+      "isDemo": true,
+      "emailVerified": true,
+      "createdAt": "2026-11-14T14:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "usr_cmc_doc_ahmed",
+      "clinicId": "clinic_crescent",
+      "doctorId": "doc_ahmed",
+      "name": "Dr. Ahmed Khan",
+      "email": "ahmed.khan@crescentmed.example",
+      "passwordHash": "",
+      "role": "doctor",
+      "permissions": [
+        "schedule:self",
+        "appointments:self",
+        "availability:self"
+      ],
+      "isActive": true,
+      "isDemo": true,
+      "emailVerified": true,
+      "createdAt": "2026-11-09T14:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "usr_mhc_owner",
+      "clinicId": "clinic_margalla",
+      "name": "Zainab Mirza",
+      "email": "owner@margallahealth.example",
+      "passwordHash": "",
+      "role": "clinic_owner",
+      "permissions": [
+        "clinic:all"
+      ],
+      "isActive": true,
+      "isDemo": true,
+      "emailVerified": true,
+      "createdAt": "2026-12-04T14:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "usr_202e96009db6",
+      "clinicId": "cln_67c603cbdffc",
+      "name": "omer hameed",
+      "email": "omerhamid.255@gmail.com",
+      "passwordHash": "814b3e914a88d35302ca9b23a1616c32:6bca1e40642ee20e8f2a2fa98004bbc5a37d26baa9c06590d44f3d2a016580c7c8ccca90a7dc21d60e6b1697918527c62e3d7c238e5ccca4bf2886bcbfe329c6",
+      "role": "clinic_owner",
+      "permissions": [
+        "clinic:all"
+      ],
+      "isActive": true,
+      "isDemo": false,
+      "emailVerified": true,
+      "createdAt": "2026-12-25T11:08:08.477Z",
+      "updatedAt": "2026-12-25T11:08:08.477Z"
+    }
+  ],
+  "patients": [
+    {
+      "id": "pat_9df6b49cc209",
+      "clinicId": "cln_67c603cbdffc",
+      "patientCode": "PT-1002",
+      "fullName": "omer hameed",
+      "phone": "+923004201482",
+      "preferredLanguage": "en",
+      "whatsappOptIn": true,
+      "isReturning": true,
+      "createdAt": "2026-12-26T11:29:27.877Z",
+      "updatedAt": "2026-12-26T11:29:27.917Z"
+    },
+    {
+      "id": "pat_01",
+      "clinicId": "clinic_crescent",
+      "patientCode": "PT-1001",
+      "fullName": "Bilal Mahmood",
+      "phone": "+923002221101",
+      "email": "bilal.m@example.com",
+      "preferredLanguage": "en",
+      "whatsappOptIn": true,
+      "isReturning": true,
+      "notes": "Prefers morning slots before noon.",
+      "createdAt": "2026-11-24T14:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "pat_02",
+      "clinicId": "clinic_crescent",
+      "patientCode": "PT-1002",
+      "fullName": "Ayesha Siddiqui",
+      "phone": "+923002221102",
+      "email": "ayesha.s@example.com",
+      "preferredLanguage": "roman_ur",
+      "whatsappOptIn": true,
+      "isReturning": true,
+      "createdAt": "2026-11-28T14:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "pat_03",
+      "clinicId": "clinic_crescent",
+      "patientCode": "PT-1003",
+      "fullName": "Usman Farooq",
+      "phone": "+923002221103",
+      "preferredLanguage": "en",
+      "whatsappOptIn": true,
+      "isReturning": false,
+      "createdAt": "2026-12-10T14:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "pat_04",
+      "clinicId": "clinic_crescent",
+      "patientCode": "PT-1004",
+      "fullName": "Sana Javed",
+      "phone": "+923002221104",
+      "preferredLanguage": "ur",
+      "whatsappOptIn": true,
+      "isReturning": true,
+      "createdAt": "2026-12-14T14:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "pat_05",
+      "clinicId": "clinic_crescent",
+      "patientCode": "PT-1005",
+      "fullName": "Imran Qadir",
+      "phone": "+923002221105",
+      "preferredLanguage": "en",
+      "whatsappOptIn": true,
+      "isReturning": true,
+      "createdAt": "2026-12-15T14:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "pat_06",
+      "clinicId": "clinic_crescent",
+      "patientCode": "PT-1006",
+      "fullName": "Mariam Hussain",
+      "phone": "+923002221106",
+      "preferredLanguage": "roman_ur",
+      "whatsappOptIn": true,
+      "isReturning": false,
+      "createdAt": "2026-12-19T14:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "pat_07",
+      "clinicId": "clinic_crescent",
+      "patientCode": "PT-1007",
+      "fullName": "Danish Raza",
+      "phone": "+923002221107",
+      "preferredLanguage": "en",
+      "whatsappOptIn": true,
+      "isReturning": false,
+      "createdAt": "2026-12-21T14:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "pat_08",
+      "clinicId": "clinic_crescent",
+      "patientCode": "PT-1008",
+      "fullName": "Nadia Saleem",
+      "phone": "+923002221108",
+      "preferredLanguage": "en",
+      "whatsappOptIn": false,
+      "isReturning": true,
+      "notes": "Opted out of automated promotional messages; keep manual reminders.",
+      "createdAt": "2026-12-22T14:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "pat_m01",
+      "clinicId": "clinic_margalla",
+      "patientCode": "MH-2001",
+      "fullName": "Hamza Abbasi",
+      "phone": "+923215009901",
+      "preferredLanguage": "en",
+      "whatsappOptIn": true,
+      "isReturning": true,
+      "createdAt": "2026-12-12T14:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "pat_m02",
+      "clinicId": "clinic_margalla",
+      "patientCode": "MH-2002",
+      "fullName": "Rabia Nawaz",
+      "phone": "+923215009902",
+      "preferredLanguage": "roman_ur",
+      "whatsappOptIn": true,
+      "isReturning": false,
+      "createdAt": "2026-12-16T14:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "pat_d458bdda9333",
+      "clinicId": "cln_67c603cbdffc",
+      "patientCode": "PT-1001",
+      "fullName": "Zainab Test Patient",
+      "phone": "+923007778899",
+      "preferredLanguage": "en",
+      "whatsappOptIn": true,
+      "isReturning": false,
+      "createdAt": "2026-12-25T11:14:36.820Z",
+      "updatedAt": "2026-12-25T11:14:36.820Z"
+    },
+    {
+      "id": "pat_9a5cfb3706e9",
+      "clinicId": "clinic_crescent",
+      "patientCode": "PT-1009",
+      "fullName": "test user name",
+      "phone": "+16315551181",
+      "preferredLanguage": "en",
+      "whatsappOptIn": true,
+      "isReturning": false,
+      "createdAt": "2026-12-27T16:35:54.289Z",
+      "updatedAt": "2026-12-27T16:35:54.289Z"
+    }
+  ],
+  "doctor_availability": [],
+  "blocked_slots": [
+    {
+      "id": "blk_01",
+      "clinicId": "clinic_crescent",
+      "doctorId": "doc_ahmed",
+      "date": "2026-12-24",
+      "startTime": "16:00",
+      "endTime": "16:30",
+      "reason": "Hospital ward round (synced from Google Calendar)",
+      "source": "google_calendar",
+      "externalEventId": "gcal_ext_901",
+      "createdAt": "2026-12-24T02:54:09.777Z"
+    },
+    {
+      "id": "blk_02",
+      "clinicId": "clinic_crescent",
+      "doctorId": "doc_sara",
+      "date": "2026-12-25",
+      "startTime": "11:00",
+      "endTime": "11:30",
+      "reason": "Clinical laser maintenance",
+      "source": "manual",
+      "createdAt": "2026-12-24T06:54:09.777Z"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "apt_f942bc62f2e9",
+      "bookingRef": "SCX-6031EC",
+      "clinicId": "cln_67c603cbdffc",
+      "branchId": "br_44c01ce81f31",
+      "patientId": "pat_9df6b49cc209",
+      "doctorId": "doc_59007adba950",
+      "date": "2026-12-26",
+      "startTime": "09:00",
+      "endTime": "09:30",
+      "duration": 30,
+      "reasonForConsultation": "General consultation",
+      "status": "confirmed",
+      "bookingSource": "receptionist",
+      "consultationFee": 3000,
+      "confirmationStatus": "confirmed",
+      "confirmationSentAt": "2026-12-26T11:29:27.917Z",
+      "followUpSentAt": null,
+      "reschedulingHistory": [],
+      "googleCalendarEventId": "gcal_evt_5a67b43b8f4f",
+      "calendarSyncStatus": "synced",
+      "calendarSyncError": null,
+      "reminder24hSent": false,
+      "reminder1hSent": false,
+      "createdAt": "2026-12-26T11:29:27.917Z",
+      "updatedAt": "2026-12-26T11:29:27.917Z"
+    },
+    {
+      "id": "apt_01",
+      "bookingRef": "CMC-4101A",
+      "clinicId": "clinic_crescent",
+      "branchId": "branch_cmc_main",
+      "patientId": "pat_01",
+      "doctorId": "doc_ahmed",
+      "date": "2026-12-24",
+      "startTime": "09:30",
+      "endTime": "10:00",
+      "duration": 30,
+      "reasonForConsultation": "Quarterly blood pressure & glucose follow-up",
+      "status": "completed",
+      "bookingSource": "whatsapp_ai",
+      "consultationFee": 3000,
+      "confirmationStatus": "confirmed",
+      "confirmationSentAt": "2026-12-23T20:54:09.777Z",
+      "followUpSentAt": null,
+      "reschedulingHistory": [],
+      "googleCalendarEventId": "gcal_evt_4101",
+      "calendarSyncStatus": "synced",
+      "reminder24hSent": true,
+      "reminder1hSent": true,
+      "createdAt": "2026-12-22T14:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "apt_02",
+      "bookingRef": "CMC-4102B",
+      "clinicId": "clinic_crescent",
+      "branchId": "branch_cmc_main",
+      "patientId": "pat_02",
+      "doctorId": "doc_sara",
+      "date": "2026-12-24",
+      "startTime": "10:30",
+      "endTime": "11:00",
+      "duration": 30,
+      "reasonForConsultation": "Persistent facial rash evaluation",
+      "status": "checked_in",
+      "bookingSource": "whatsapp_ai",
+      "consultationFee": 4500,
+      "confirmationStatus": "confirmed",
+      "confirmationSentAt": "2026-12-24T00:54:09.777Z",
+      "followUpSentAt": null,
+      "reschedulingHistory": [],
+      "googleCalendarEventId": "gcal_evt_4102",
+      "calendarSyncStatus": "synced",
+      "reminder24hSent": true,
+      "reminder1hSent": true,
+      "createdAt": "2026-12-22T14:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "apt_03",
+      "bookingRef": "CMC-4103C",
+      "clinicId": "clinic_crescent",
+      "branchId": "branch_cmc_main",
+      "patientId": "pat_03",
+      "doctorId": "doc_ali",
+      "date": "2026-12-24",
+      "startTime": "11:00",
+      "endTime": "11:45",
+      "duration": 45,
+      "reasonForConsultation": "Routine ECG review and lipid panel",
+      "status": "confirmed",
+      "bookingSource": "receptionist",
+      "consultationFee": 5500,
+      "confirmationStatus": "confirmed",
+      "confirmationSentAt": "2026-12-24T04:54:09.777Z",
+      "followUpSentAt": null,
+      "reschedulingHistory": [],
+      "googleCalendarEventId": null,
+      "calendarSyncStatus": "needs_repair",
+      "calendarSyncError": "Doctor Google Calendar authorization not connected yet.",
+      "reminder24hSent": true,
+      "reminder1hSent": false,
+      "createdAt": "2026-12-23T14:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "apt_04",
+      "bookingRef": "CMC-4104D",
+      "clinicId": "clinic_crescent",
+      "branchId": "branch_cmc_main",
+      "patientId": "pat_04",
+      "doctorId": "doc_ahmed",
+      "date": "2026-12-24",
+      "startTime": "11:30",
+      "endTime": "12:00",
+      "duration": 30,
+      "reasonForConsultation": "Seasonal cough and fatigue",
+      "status": "pending",
+      "bookingSource": "whatsapp_ai",
+      "consultationFee": 3000,
+      "confirmationStatus": "follow_up_sent",
+      "confirmationSentAt": "2026-12-24T04:54:09.777Z",
+      "followUpSentAt": "2026-12-24T11:54:09.777Z",
+      "reschedulingHistory": [],
+      "googleCalendarEventId": "gcal_evt_4104",
+      "calendarSyncStatus": "synced",
+      "reminder24hSent": true,
+      "reminder1hSent": false,
+      "createdAt": "2026-12-23T18:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "apt_05",
+      "bookingRef": "CMC-4105E",
+      "clinicId": "clinic_crescent",
+      "branchId": "branch_cmc_main",
+      "patientId": "pat_05",
+      "doctorId": "doc_ahmed",
+      "date": "2026-12-24",
+      "startTime": "14:30",
+      "endTime": "15:00",
+      "duration": 30,
+      "reasonForConsultation": "Follow-up after lab work",
+      "status": "confirmed",
+      "bookingSource": "waitlist_recovery",
+      "consultationFee": 3000,
+      "confirmationStatus": "confirmed",
+      "confirmationSentAt": "2026-12-24T12:54:09.777Z",
+      "followUpSentAt": null,
+      "reschedulingHistory": [],
+      "googleCalendarEventId": "gcal_evt_4105",
+      "calendarSyncStatus": "synced",
+      "reminder24hSent": false,
+      "reminder1hSent": false,
+      "createdAt": "2026-12-24T12:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "apt_06",
+      "bookingRef": "CMC-4106F",
+      "clinicId": "clinic_crescent",
+      "branchId": "branch_cmc_main",
+      "patientId": "pat_06",
+      "doctorId": "doc_sara",
+      "date": "2026-12-24",
+      "startTime": "15:00",
+      "endTime": "15:30",
+      "duration": 30,
+      "reasonForConsultation": "Skin allergy consultation",
+      "status": "confirmed",
+      "bookingSource": "walk_in",
+      "consultationFee": 4500,
+      "confirmationStatus": "confirmed",
+      "confirmationSentAt": null,
+      "followUpSentAt": null,
+      "reschedulingHistory": [],
+      "googleCalendarEventId": "gcal_evt_4106",
+      "calendarSyncStatus": "pending",
+      "reminder24hSent": false,
+      "reminder1hSent": false,
+      "createdAt": "2026-12-24T14:09:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "apt_07",
+      "bookingRef": "CMC-4107G",
+      "clinicId": "clinic_crescent",
+      "branchId": "branch_cmc_dha",
+      "patientId": "pat_07",
+      "doctorId": "doc_ahmed",
+      "date": "2026-12-25",
+      "startTime": "10:00",
+      "endTime": "10:30",
+      "duration": 30,
+      "reasonForConsultation": "Annual physical examination",
+      "status": "confirmed",
+      "bookingSource": "whatsapp_ai",
+      "consultationFee": 3000,
+      "confirmationStatus": "confirmed",
+      "reschedulingHistory": [],
+      "googleCalendarEventId": "gcal_evt_4107",
+      "calendarSyncStatus": "synced",
+      "reminder24hSent": false,
+      "reminder1hSent": false,
+      "createdAt": "2026-12-24T08:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "apt_08",
+      "bookingRef": "CMC-4108H",
+      "clinicId": "clinic_crescent",
+      "branchId": "branch_cmc_main",
+      "patientId": "pat_08",
+      "doctorId": "doc_sara",
+      "date": "2026-12-26",
+      "startTime": "12:00",
+      "endTime": "12:30",
+      "duration": 30,
+      "reasonForConsultation": "Acne treatment review",
+      "status": "rescheduled",
+      "bookingSource": "whatsapp_ai",
+      "consultationFee": 4500,
+      "confirmationStatus": "unconfirmed",
+      "reschedulingHistory": [
+        {
+          "previousDate": "2026-12-25",
+          "previousStartTime": "15:00",
+          "previousEndTime": "15:30",
+          "newDate": "2026-12-26",
+          "newStartTime": "12:00",
+          "newEndTime": "12:30",
+          "reason": "Patient requested morning/noon slot via WhatsApp",
+          "changedBy": "AI Receptionist",
+          "changedAt": "2026-12-24T11:54:09.777Z"
+        }
+      ],
+      "googleCalendarEventId": "gcal_evt_4108",
+      "calendarSyncStatus": "synced",
+      "reminder24hSent": false,
+      "reminder1hSent": false,
+      "createdAt": "2026-12-21T14:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "apt_09",
+      "bookingRef": "CMC-4109J",
+      "clinicId": "clinic_crescent",
+      "branchId": "branch_cmc_main",
+      "patientId": "pat_01",
+      "doctorId": "doc_ali",
+      "date": "2026-12-27",
+      "startTime": "10:15",
+      "endTime": "11:00",
+      "duration": 45,
+      "reasonForConsultation": "Hypertension follow-up",
+      "status": "confirmed",
+      "bookingSource": "admin",
+      "consultationFee": 5500,
+      "confirmationStatus": "confirmed",
+      "reschedulingHistory": [],
+      "googleCalendarEventId": null,
+      "calendarSyncStatus": "not_connected",
+      "reminder24hSent": true,
+      "reminder1hSent": false,
+      "createdAt": "2026-12-24T02:54:09.777Z",
+      "updatedAt": "2026-12-26T06:33:50.684Z"
+    },
+    {
+      "id": "apt_h1",
+      "bookingRef": "CMC-3901A",
+      "clinicId": "clinic_crescent",
+      "branchId": "branch_cmc_main",
+      "patientId": "pat_02",
+      "doctorId": "doc_ahmed",
+      "date": "2026-12-23",
+      "startTime": "10:00",
+      "endTime": "10:30",
+      "duration": 30,
+      "reasonForConsultation": "Routine checkup",
+      "status": "completed",
+      "bookingSource": "whatsapp_ai",
+      "consultationFee": 3000,
+      "confirmationStatus": "confirmed",
+      "reschedulingHistory": [],
+      "calendarSyncStatus": "synced",
+      "reminder24hSent": true,
+      "reminder1hSent": true,
+      "createdAt": "2026-12-20T14:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "apt_h2",
+      "bookingRef": "CMC-3902B",
+      "clinicId": "clinic_crescent",
+      "branchId": "branch_cmc_main",
+      "patientId": "pat_03",
+      "doctorId": "doc_sara",
+      "date": "2026-12-23",
+      "startTime": "11:30",
+      "endTime": "12:00",
+      "duration": 30,
+      "reasonForConsultation": "Dermatitis follow-up",
+      "status": "completed",
+      "bookingSource": "waitlist_recovery",
+      "consultationFee": 4500,
+      "confirmationStatus": "confirmed",
+      "reschedulingHistory": [],
+      "calendarSyncStatus": "synced",
+      "reminder24hSent": true,
+      "reminder1hSent": true,
+      "createdAt": "2026-12-21T14:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "apt_h3",
+      "bookingRef": "CMC-3903C",
+      "clinicId": "clinic_crescent",
+      "branchId": "branch_cmc_main",
+      "patientId": "pat_04",
+      "doctorId": "doc_ali",
+      "date": "2026-12-23",
+      "startTime": "14:00",
+      "endTime": "14:45",
+      "duration": 45,
+      "reasonForConsultation": "Chest palpitations review",
+      "status": "no_show",
+      "bookingSource": "receptionist",
+      "consultationFee": 5500,
+      "confirmationStatus": "unconfirmed",
+      "reschedulingHistory": [],
+      "calendarSyncStatus": "not_connected",
+      "reminder24hSent": true,
+      "reminder1hSent": true,
+      "createdAt": "2026-12-20T14:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "apt_h4",
+      "bookingRef": "CMC-3804D",
+      "clinicId": "clinic_crescent",
+      "branchId": "branch_cmc_dha",
+      "patientId": "pat_05",
+      "doctorId": "doc_ahmed",
+      "date": "2026-12-22",
+      "startTime": "09:30",
+      "endTime": "10:00",
+      "duration": 30,
+      "reasonForConsultation": "Blood sugar evaluation",
+      "status": "completed",
+      "bookingSource": "whatsapp_ai",
+      "consultationFee": 3000,
+      "confirmationStatus": "confirmed",
+      "reschedulingHistory": [],
+      "calendarSyncStatus": "synced",
+      "reminder24hSent": true,
+      "reminder1hSent": true,
+      "createdAt": "2026-12-19T14:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "apt_h5",
+      "bookingRef": "CMC-3805E",
+      "clinicId": "clinic_crescent",
+      "branchId": "branch_cmc_main",
+      "patientId": "pat_06",
+      "doctorId": "doc_sara",
+      "date": "2026-12-22",
+      "startTime": "14:30",
+      "endTime": "15:00",
+      "duration": 30,
+      "reasonForConsultation": "Hair fall consultation",
+      "status": "cancelled",
+      "bookingSource": "whatsapp_ai",
+      "consultationFee": 4500,
+      "confirmationStatus": "declined",
+      "cancellationReason": "Work travel conflict",
+      "reschedulingHistory": [],
+      "calendarSyncStatus": "synced",
+      "reminder24hSent": true,
+      "reminder1hSent": false,
+      "createdAt": "2026-12-18T14:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "apt_h6",
+      "bookingRef": "CMC-3706F",
+      "clinicId": "clinic_crescent",
+      "branchId": "branch_cmc_main",
+      "patientId": "pat_07",
+      "doctorId": "doc_ali",
+      "date": "2026-12-21",
+      "startTime": "10:30",
+      "endTime": "11:15",
+      "duration": 45,
+      "reasonForConsultation": "Blood pressure monitoring",
+      "status": "completed",
+      "bookingSource": "whatsapp_ai",
+      "consultationFee": 5500,
+      "confirmationStatus": "confirmed",
+      "reschedulingHistory": [],
+      "calendarSyncStatus": "not_connected",
+      "reminder24hSent": true,
+      "reminder1hSent": true,
+      "createdAt": "2026-12-18T14:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "apt_h7",
+      "bookingRef": "CMC-3607G",
+      "clinicId": "clinic_crescent",
+      "branchId": "branch_cmc_main",
+      "patientId": "pat_01",
+      "doctorId": "doc_ahmed",
+      "date": "2026-12-20",
+      "startTime": "11:00",
+      "endTime": "11:30",
+      "duration": 30,
+      "reasonForConsultation": "General fever check",
+      "status": "completed",
+      "bookingSource": "waitlist_recovery",
+      "consultationFee": 3000,
+      "confirmationStatus": "confirmed",
+      "reschedulingHistory": [],
+      "calendarSyncStatus": "synced",
+      "reminder24hSent": true,
+      "reminder1hSent": true,
+      "createdAt": "2026-12-17T14:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "apt_h8",
+      "bookingRef": "CMC-3508H",
+      "clinicId": "clinic_crescent",
+      "branchId": "branch_cmc_main",
+      "patientId": "pat_08",
+      "doctorId": "doc_sara",
+      "date": "2026-12-19",
+      "startTime": "15:00",
+      "endTime": "15:30",
+      "duration": 30,
+      "reasonForConsultation": "Eczema cream follow-up",
+      "status": "completed",
+      "bookingSource": "receptionist",
+      "consultationFee": 4500,
+      "confirmationStatus": "confirmed",
+      "reschedulingHistory": [],
+      "calendarSyncStatus": "synced",
+      "reminder24hSent": true,
+      "reminder1hSent": true,
+      "createdAt": "2026-12-16T14:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "apt_m01",
+      "bookingRef": "MHC-8101A",
+      "clinicId": "clinic_margalla",
+      "branchId": "branch_mhc_main",
+      "patientId": "pat_m01",
+      "doctorId": "doc_nadia",
+      "date": "2026-12-24",
+      "startTime": "10:00",
+      "endTime": "10:20",
+      "duration": 20,
+      "reasonForConsultation": "Pediatric immunization visit",
+      "status": "confirmed",
+      "bookingSource": "whatsapp_ai",
+      "consultationFee": 2800,
+      "confirmationStatus": "confirmed",
+      "reschedulingHistory": [],
+      "calendarSyncStatus": "synced",
+      "reminder24hSent": true,
+      "reminder1hSent": false,
+      "createdAt": "2026-12-23T22:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "apt_m02",
+      "bookingRef": "MHC-8102B",
+      "clinicId": "clinic_margalla",
+      "branchId": "branch_mhc_main",
+      "patientId": "pat_m02",
+      "doctorId": "doc_kamran",
+      "date": "2026-12-25",
+      "startTime": "11:00",
+      "endTime": "11:20",
+      "duration": 20,
+      "reasonForConsultation": "General checkup",
+      "status": "pending",
+      "bookingSource": "receptionist",
+      "consultationFee": 2500,
+      "confirmationStatus": "unconfirmed",
+      "reschedulingHistory": [],
+      "calendarSyncStatus": "not_connected",
+      "reminder24hSent": false,
+      "reminder1hSent": false,
+      "createdAt": "2026-12-24T06:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    }
+  ],
+  "waiting_lists": [
+    {
+      "id": "wl_01",
+      "clinicId": "clinic_crescent",
+      "branchId": "branch_cmc_main",
+      "patientId": "pat_06",
+      "doctorId": "doc_ahmed",
+      "preferredDates": [
+        "2026-12-24",
+        "2026-12-25"
+      ],
+      "preferredTimeRange": "morning",
+      "duration": 30,
+      "isUrgent": false,
+      "priorityScore": 100,
+      "status": "waiting",
+      "notes": "Flexible for any cancellation before 1 PM.",
+      "createdAt": "2026-12-23T20:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "wl_02",
+      "clinicId": "clinic_crescent",
+      "branchId": "branch_cmc_main",
+      "patientId": "pat_07",
+      "doctorId": "doc_ahmed",
+      "preferredDates": [
+        "2026-12-24",
+        "2026-12-25"
+      ],
+      "preferredTimeRange": "any",
+      "duration": 30,
+      "isUrgent": true,
+      "priorityScore": 150,
+      "status": "waiting",
+      "notes": "Needs early lab review.",
+      "createdAt": "2026-12-24T02:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "wl_03",
+      "clinicId": "clinic_crescent",
+      "branchId": "branch_cmc_main",
+      "patientId": "pat_03",
+      "doctorId": "doc_sara",
+      "preferredDates": [
+        "2026-12-25",
+        "2026-12-26"
+      ],
+      "preferredTimeRange": "afternoon",
+      "duration": 30,
+      "isUrgent": false,
+      "priorityScore": 95,
+      "status": "waiting",
+      "createdAt": "2026-12-24T08:54:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    }
+  ],
+  "waiting_list_offers": [
+    {
+      "id": "wlo_01",
+      "clinicId": "clinic_crescent",
+      "waitlistEntryId": "wl_01",
+      "patientId": "pat_05",
+      "doctorId": "doc_ahmed",
+      "branchId": "branch_cmc_main",
+      "sourceCancelledAppointmentId": "apt_h5",
+      "slotKey": "doc_ahmed|2026-12-24|14:30",
+      "date": "2026-12-24",
+      "startTime": "14:30",
+      "endTime": "15:00",
+      "duration": 30,
+      "status": "accepted",
+      "expiresAt": "2026-12-24T13:54:09.777Z",
+      "respondedAt": "2026-12-24T12:54:09.777Z",
+      "createdAt": "2026-12-24T12:24:09.777Z"
+    }
+  ],
+  "conversations": [
+    {
+      "id": "conv_782efc464c16",
+      "clinicId": "clinic_crescent",
+      "patientId": "pat_9a5cfb3706e9",
+      "whatsappPhone": "+16315551181",
+      "patientName": "test user name",
+      "mode": "ai_active",
+      "language": "en",
+      "lastMessageAt": "2026-12-27T16:35:54.289Z",
+      "unreadCount": 1,
+      "createdAt": "2026-12-27T16:35:54.289Z",
+      "updatedAt": "2026-12-27T16:35:54.289Z"
+    },
+    {
+      "id": "conv_9941d1cf244e",
+      "clinicId": "cln_67c603cbdffc",
+      "patientId": "pat_d458bdda9333",
+      "whatsappPhone": "+923007778899",
+      "patientName": "Zainab Test Patient",
+      "mode": "ai_active",
+      "language": "en",
+      "lastMessageAt": "2026-12-25T11:34:20.255Z",
+      "unreadCount": 0,
+      "createdAt": "2026-12-25T11:14:36.820Z",
+      "updatedAt": "2026-12-25T11:34:20.255Z"
+    },
+    {
+      "id": "conv_01",
+      "clinicId": "clinic_crescent",
+      "patientId": "pat_02",
+      "whatsappPhone": "+923002221102",
+      "patientName": "Ayesha Siddiqui",
+      "mode": "ai_active",
+      "relatedAppointmentId": "apt_02",
+      "language": "roman_ur",
+      "lastMessageAt": "2026-12-24T14:29:09.777Z",
+      "unreadCount": 0,
+      "createdAt": "2026-12-24T00:54:09.777Z",
+      "updatedAt": "2026-12-24T14:29:09.777Z"
+    },
+    {
+      "id": "conv_02",
+      "clinicId": "clinic_crescent",
+      "patientId": "pat_04",
+      "whatsappPhone": "+923002221104",
+      "patientName": "Sana Javed",
+      "mode": "human_takeover",
+      "assignedStaffId": "usr_cmc_reception",
+      "assignedStaffName": "Hina Tariq",
+      "relatedAppointmentId": "apt_04",
+      "handoverReason": "Patient asked about insurance panel billing verification.",
+      "language": "en",
+      "lastMessageAt": "2026-12-24T14:42:09.777Z",
+      "unreadCount": 1,
+      "createdAt": "2026-12-24T09:54:09.777Z",
+      "updatedAt": "2026-12-24T14:42:09.777Z"
+    },
+    {
+      "id": "conv_03",
+      "clinicId": "clinic_margalla",
+      "patientId": "pat_m01",
+      "whatsappPhone": "+923215009901",
+      "patientName": "Hamza Abbasi",
+      "mode": "ai_active",
+      "relatedAppointmentId": "apt_m01",
+      "language": "en",
+      "lastMessageAt": "2026-12-24T14:14:09.777Z",
+      "unreadCount": 0,
+      "createdAt": "2026-12-23T22:54:09.777Z",
+      "updatedAt": "2026-12-24T14:14:09.777Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg_01",
+      "clinicId": "clinic_crescent",
+      "conversationId": "conv_01",
+      "sender": "patient",
+      "senderName": "Ayesha Siddiqui",
+      "text": "Assalam o Alaikum, mujhe skin doctor se appointment chahiye kal subah.",
+      "channel": "whatsapp",
+      "deliveryStatus": "delivered",
+      "createdAt": "2026-12-24T14:12:09.777Z"
+    },
+    {
+      "id": "msg_02",
+      "clinicId": "clinic_crescent",
+      "conversationId": "conv_01",
+      "sender": "ai",
+      "senderName": "AI Receptionist",
+      "text": "Walaikum Assalam Ayesha! Crescent Medical Center mein hamari dermatologist Dr. Sara Malik hain. Main unki subah ki availability check kar deti hoon: 10:30 AM available hai. Kya main ye slot confirm kar doon?",
+      "channel": "whatsapp",
+      "deliveryStatus": "read",
+      "toolCalls": [
+        {
+          "toolName": "get_doctors",
+          "args": {
+            "specialization": "Dermatologist"
+          },
+          "resultSummary": "Found Dr. Sara Malik (30 min, PKR 4500)",
+          "status": "ok",
+          "timestamp": "2026-12-24T14:13:09.777Z"
+        },
+        {
+          "toolName": "get_doctor_availability",
+          "args": {
+            "doctorId": "doc_sara",
+            "preferredTimeRange": "morning"
+          },
+          "resultSummary": "3 available morning slots returned",
+          "status": "ok",
+          "timestamp": "2026-12-24T14:13:09.777Z"
+        }
+      ],
+      "createdAt": "2026-12-24T14:13:09.777Z"
+    },
+    {
+      "id": "msg_03",
+      "clinicId": "clinic_crescent",
+      "conversationId": "conv_01",
+      "sender": "patient",
+      "senderName": "Ayesha Siddiqui",
+      "text": "Ji 10:30 AM confirm kar dein.",
+      "channel": "whatsapp",
+      "deliveryStatus": "delivered",
+      "createdAt": "2026-12-24T14:28:09.777Z"
+    },
+    {
+      "id": "msg_04",
+      "clinicId": "clinic_crescent",
+      "conversationId": "conv_01",
+      "sender": "ai",
+      "senderName": "AI Receptionist",
+      "text": "Aapki appointment Dr. Sara Malik ke saath 10:30 AM par confirm ho gayi hai. Booking reference: CMC-4102B. Aapko 1 ghanta pehle reminder bhej diya jayega.",
+      "channel": "whatsapp",
+      "deliveryStatus": "read",
+      "toolCalls": [
+        {
+          "toolName": "create_appointment",
+          "args": {
+            "doctorId": "doc_sara",
+            "startTime": "10:30"
+          },
+          "resultSummary": "Booked atomically: CMC-4102B",
+          "status": "ok",
+          "timestamp": "2026-12-24T14:29:09.777Z"
+        }
+      ],
+      "createdAt": "2026-12-24T14:29:09.777Z"
+    },
+    {
+      "id": "msg_05",
+      "clinicId": "clinic_crescent",
+      "conversationId": "conv_02",
+      "sender": "patient",
+      "senderName": "Sana Javed",
+      "text": "Hi, does Crescent accept State Life panel insurance directly for Dr. Ahmed?",
+      "channel": "whatsapp",
+      "deliveryStatus": "delivered",
+      "createdAt": "2026-12-24T14:36:09.777Z"
+    },
+    {
+      "id": "msg_06",
+      "clinicId": "clinic_crescent",
+      "conversationId": "conv_02",
+      "sender": "ai",
+      "senderName": "AI Receptionist",
+      "text": "I want to make sure you get accurate billing information. I am transferring this conversation to our reception desk so a team member can confirm panel coverage.",
+      "channel": "whatsapp",
+      "deliveryStatus": "read",
+      "toolCalls": [
+        {
+          "toolName": "transfer_to_receptionist",
+          "args": {
+            "reason": "Insurance panel billing verification"
+          },
+          "resultSummary": "Conversation handed over; AI paused",
+          "status": "ok",
+          "timestamp": "2026-12-24T14:37:09.777Z"
+        }
+      ],
+      "createdAt": "2026-12-24T14:37:09.777Z"
+    },
+    {
+      "id": "msg_07",
+      "clinicId": "clinic_crescent",
+      "conversationId": "conv_02",
+      "sender": "receptionist",
+      "senderName": "Hina Tariq",
+      "text": "Hello Sana, we accept State Life reimbursement receipts on arrival. Please bring your panel card when checking in.",
+      "channel": "whatsapp",
+      "deliveryStatus": "delivered",
+      "createdAt": "2026-12-24T14:42:09.777Z"
+    },
+    {
+      "id": "msg_00e644a1a89f",
+      "clinicId": "cln_67c603cbdffc",
+      "conversationId": "conv_9941d1cf244e",
+      "sender": "patient",
+      "senderName": "Zainab Test Patient",
+      "text": "Hi, I want to book an appointment.",
+      "channel": "simulator",
+      "deliveryStatus": "delivered",
+      "createdAt": "2026-12-25T11:14:36.820Z"
+    },
+    {
+      "id": "msg_0b04255a1ed6",
+      "clinicId": "cln_67c603cbdffc",
+      "conversationId": "conv_9941d1cf244e",
+      "sender": "ai",
+      "senderName": "AI Receptionist",
+      "text": "Hello Zainab! Welcome to **shifa clinic**. 😊\n\nI'd be happy to help you book an appointment. However, there are currently no active doctors listed in our online booking system right now.\n\nYou can reach our **Main Branch** directly:\n• **Hours:** 09:00 – 18:00 (Asia/Karachi)\n• **Phone:** 03004201482\n\nWould you like me to transfer you to our receptionist so they can assist you with scheduling?",
+      "channel": "simulator",
+      "deliveryStatus": "delivered",
+      "toolCalls": [
+        {
+          "toolName": "get_doctors",
+          "args": {},
+          "resultSummary": "Found 0 matching doctor(s)",
+          "status": "ok",
+          "timestamp": "2026-12-25T11:15:44.344Z"
+        },
+        {
+          "toolName": "get_clinic_information",
+          "args": {},
+          "resultSummary": "Returned clinic info (1 branches)",
+          "status": "ok",
+          "timestamp": "2026-12-25T11:16:34.690Z"
+        }
+      ],
+      "createdAt": "2026-12-25T11:17:33.963Z"
+    },
+    {
+      "id": "msg_145492867016",
+      "clinicId": "cln_67c603cbdffc",
+      "conversationId": "conv_9941d1cf244e",
+      "sender": "patient",
+      "senderName": "Zainab Test Patient",
+      "text": "mujhe Dr Shazia khalil se milna hai",
+      "channel": "simulator",
+      "deliveryStatus": "delivered",
+      "createdAt": "2026-12-25T11:29:24.996Z"
+    },
+    {
+      "id": "msg_b6c873498ea0",
+      "clinicId": "cln_67c603cbdffc",
+      "conversationId": "conv_9941d1cf244e",
+      "sender": "ai",
+      "senderName": "AI Receptionist",
+      "text": "Maazrat pehle wali ghalti ke liye! Ji bilkul, **Dr. Shazia khalil** available hain. 😊\n\n**Doctor Details:**\n• **Specialization:** Nutritionist\n• **Fee:** PKR 3,000 (30 minutes)\n• **Branch:** Main Branch\n\n**Aaj (25 Dec 2026) ke available slots:**\n• 3:00 PM – 3:30 PM\n• 3:30 PM – 4:00 PM\n• 4:00 PM – 4:30 PM\n• 4:30 PM – 5:00 PM\n• 5:00 PM – 5:30 PM\n• 5:30 PM – 6:00 PM\n\nAap aaj ka konsa time slot book karna chahengi, ya kisi aur date ka check karun? Sath hi apni consultation ki wajah (reason) bhi bata dein.",
+      "channel": "simulator",
+      "deliveryStatus": "delivered",
+      "toolCalls": [
+        {
+          "toolName": "get_doctors",
+          "args": {},
+          "resultSummary": "Found 2 matching doctor(s)",
+          "status": "ok",
+          "timestamp": "2026-12-25T11:32:19.675Z"
+        },
+        {
+          "toolName": "get_clinic_information",
+          "args": {},
+          "resultSummary": "Returned clinic info (1 branches)",
+          "status": "ok",
+          "timestamp": "2026-12-25T11:32:19.681Z"
+        },
+        {
+          "toolName": "get_doctor_availability",
+          "args": {
+            "branchId": "br_44c01ce81f31",
+            "date": "2026-12-25",
+            "doctorId": "doc_720100552e87"
+          },
+          "resultSummary": "6 of 6 available slots returned",
+          "status": "ok",
+          "timestamp": "2026-12-25T11:32:38.470Z"
+        }
+      ],
+      "createdAt": "2026-12-25T11:34:20.255Z"
+    },
+    {
+      "id": "msg_e9d89b3dcaaf",
+      "clinicId": "clinic_crescent",
+      "conversationId": "conv_782efc464c16",
+      "sender": "patient",
+      "senderName": "test user name",
+      "text": "this is a text message",
+      "channel": "whatsapp",
+      "externalMessageId": "ABGGFlA5Fpa",
+      "deliveryStatus": "delivered",
+      "createdAt": "2026-12-27T16:35:54.289Z"
+    },
+    {
+      "id": "msg_9969d706609a",
+      "clinicId": "clinic_crescent",
+      "conversationId": "conv_782efc464c16",
+      "sender": "ai",
+      "senderName": "AI Receptionist",
+      "text": "Hello! Welcome to Crescent Medical Center. 😊\n\nYour message came through clearly! How can I help you today? I can assist with:\n• Booking an appointment\n• Checking doctor availability & fees\n• Rescheduling or canceling an existing booking\n• Clinic hours & branch locations\n\nJust let me know what you need!",
+      "channel": "whatsapp",
+      "deliveryStatus": "sent",
+      "toolCalls": [],
+      "createdAt": "2026-12-27T16:36:02.254Z"
+    }
+  ],
+  "reminders": [
+    {
+      "id": "rem_01",
+      "clinicId": "clinic_crescent",
+      "appointmentId": "apt_03",
+      "patientId": "pat_03",
+      "type": "1h_reminder",
+      "scheduledFor": "2026-12-24T15:39:09.777Z",
+      "status": "pending",
+      "idempotencyKey": "apt_03:1h_reminder",
+      "createdAt": "2026-12-24T02:54:09.777Z"
+    },
+    {
+      "id": "rem_02",
+      "clinicId": "clinic_crescent",
+      "appointmentId": "apt_04",
+      "patientId": "pat_04",
+      "type": "no_show_confirmation",
+      "scheduledFor": "2026-12-24T04:54:09.777Z",
+      "status": "sent",
+      "idempotencyKey": "apt_04:no_show_confirmation",
+      "sentAt": "2026-12-24T04:54:09.777Z",
+      "createdAt": "2026-12-23T18:54:09.777Z"
+    },
+    {
+      "id": "rem_03",
+      "clinicId": "clinic_crescent",
+      "appointmentId": "apt_05",
+      "patientId": "pat_05",
+      "type": "1h_reminder",
+      "scheduledFor": "2026-12-24T16:24:09.777Z",
+      "status": "pending",
+      "idempotencyKey": "apt_05:1h_reminder",
+      "createdAt": "2026-12-24T12:54:09.777Z"
+    },
+    {
+      "id": "rem_c3a2a03782b6",
+      "clinicId": "cln_67c603cbdffc",
+      "appointmentId": "apt_f942bc62f2e9",
+      "patientId": "pat_9df6b49cc209",
+      "type": "24h_reminder",
+      "scheduledFor": "2026-12-25T04:00:00.000Z",
+      "status": "pending",
+      "idempotencyKey": "apt_f942bc62f2e9:24h_reminder",
+      "createdAt": "2026-12-26T11:29:27.917Z"
+    },
+    {
+      "id": "rem_e9ac37d2c4b8",
+      "clinicId": "cln_67c603cbdffc",
+      "appointmentId": "apt_f942bc62f2e9",
+      "patientId": "pat_9df6b49cc209",
+      "type": "1h_reminder",
+      "scheduledFor": "2026-12-26T03:00:00.000Z",
+      "status": "pending",
+      "idempotencyKey": "apt_f942bc62f2e9:1h_reminder",
+      "createdAt": "2026-12-26T11:29:27.917Z"
+    }
+  ],
+  "calendar_integrations": [
+    {
+      "id": "cal_01",
+      "clinicId": "clinic_crescent",
+      "doctorId": "doc_ahmed",
+      "provider": "google_calendar",
+      "calendarId": "primary",
+      "connectedEmail": "dr.ahmed.clinic@gmail.com",
+      "status": "connected",
+      "blockBusyEvents": true,
+      "lastSyncedAt": "2026-12-24T14:49:09.777Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "cal_02",
+      "clinicId": "clinic_crescent",
+      "doctorId": "doc_sara",
+      "provider": "google_calendar",
+      "calendarId": "primary",
+      "connectedEmail": "dr.sara.derm@gmail.com",
+      "status": "connected",
+      "blockBusyEvents": true,
+      "lastSyncedAt": "2026-12-24T14:46:09.778Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "cal_03",
+      "clinicId": "clinic_crescent",
+      "doctorId": "doc_ali",
+      "provider": "google_calendar",
+      "calendarId": "primary",
+      "connectedEmail": "ali.raza@crescentmed.example",
+      "status": "expired",
+      "blockBusyEvents": true,
+      "lastSyncedAt": "2026-12-22T14:54:09.778Z",
+      "lastError": "OAuth refresh token expired. Reconnect Google Calendar to resume sync.",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "cal_ac9c8183efed",
+      "clinicId": "cln_67c603cbdffc",
+      "doctorId": "doc_59007adba950",
+      "provider": "google_calendar",
+      "calendarId": "primary",
+      "connectedEmail": "",
+      "status": "connected",
+      "blockBusyEvents": true,
+      "lastSyncedAt": "2026-12-25T11:21:54.574Z",
+      "updatedAt": "2026-12-25T11:21:54.574Z"
+    },
+    {
+      "id": "cal_5a13e6a5d038",
+      "clinicId": "cln_67c603cbdffc",
+      "doctorId": "doc_720100552e87",
+      "provider": "google_calendar",
+      "calendarId": "primary",
+      "connectedEmail": "",
+      "status": "connected",
+      "blockBusyEvents": true,
+      "lastSyncedAt": "2026-12-25T11:28:47.884Z",
+      "updatedAt": "2026-12-25T11:28:47.884Z"
+    }
+  ],
+  "whatsapp_integrations": [
+    {
+      "id": "wa_01",
+      "clinicId": "clinic_crescent",
+      "branchId": "branch_cmc_main",
+      "phoneNumberId": "dev_phone_cmc_01",
+      "businessAccountId": "dev_waba_cmc",
+      "displayPhoneNumber": "+92 300 555 0190",
+      "verifyTokenConfigured": false,
+      "status": "sandbox_mode",
+      "approvedTemplates": [
+        "appointment_confirmation_v1",
+        "appointment_reminder_24h_v1",
+        "appointment_reminder_1h_v1",
+        "waitlist_slot_offer_v1",
+        "attendance_confirmation_v1"
+      ],
+      "lastWebhookAt": "2026-12-27T16:35:54.289Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "wa_02",
+      "clinicId": "clinic_margalla",
+      "branchId": "branch_mhc_main",
+      "phoneNumberId": "dev_phone_mhc_01",
+      "businessAccountId": "dev_waba_mhc",
+      "displayPhoneNumber": "+92 321 555 0240",
+      "verifyTokenConfigured": false,
+      "status": "sandbox_mode",
+      "approvedTemplates": [
+        "appointment_confirmation_v1",
+        "appointment_reminder_1h_v1"
+      ],
+      "lastWebhookAt": "2026-12-24T14:14:09.778Z",
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    }
+  ],
+  "notification_logs": [
+    {
+      "id": "nlog_fa3e8fd7653c",
+      "clinicId": "cln_67c603cbdffc",
+      "channel": "google_calendar",
+      "eventType": "calendar_event_create",
+      "recipient": "",
+      "payloadSummary": "Synced SCX-6031EC (2026-12-26 09:00–09:30)",
+      "idempotencyKey": "apt_f942bc62f2e9:gcal_create",
+      "status": "sandbox_logged",
+      "error": null,
+      "attempts": 1,
+      "createdAt": "2026-12-26T11:29:27.934Z"
+    },
+    {
+      "id": "nlog_5cfed9f67809",
+      "clinicId": "cln_67c603cbdffc",
+      "channel": "whatsapp",
+      "eventType": "booking_confirmation",
+      "recipient": "+923004201482",
+      "payloadSummary": "Booking confirmed: SCX-6031EC with Dr. Nadia Ali on 2026-12-26 at 09:00",
+      "idempotencyKey": "apt_f942bc62f2e9:booking_confirmation",
+      "status": "sent",
+      "error": null,
+      "attempts": 1,
+      "createdAt": "2026-12-26T11:29:27.934Z"
+    },
+    {
+      "id": "nlog_0bdab19b971d",
+      "clinicId": "clinic_crescent",
+      "channel": "whatsapp",
+      "eventType": "appointment_reminder_24h",
+      "recipient": "+923002221101",
+      "payloadSummary": "24h reminder: Bilal Mahmood, appointment with Dr. Ali Raza on 2026-12-27 at 10:15.",
+      "idempotencyKey": "apt_09:24h_reminder",
+      "status": "sent",
+      "error": null,
+      "attempts": 1,
+      "createdAt": "2026-12-26T06:33:50.704Z"
+    },
+    {
+      "id": "nlog_01",
+      "clinicId": "clinic_crescent",
+      "channel": "whatsapp",
+      "eventType": "booking_confirmation",
+      "recipient": "+923002221102",
+      "payloadSummary": "Booking confirmed: CMC-4102B with Dr. Sara Malik",
+      "idempotencyKey": "apt_02:booking_confirmation",
+      "status": "sandbox_logged",
+      "attempts": 1,
+      "createdAt": "2026-12-24T14:29:09.778Z"
+    },
+    {
+      "id": "nlog_02",
+      "clinicId": "clinic_crescent",
+      "channel": "whatsapp",
+      "eventType": "waitlist_accepted",
+      "recipient": "+923002221105",
+      "payloadSummary": "Waitlist slot claimed: CMC-4105E with Dr. Ahmed Khan at 14:30",
+      "idempotencyKey": "wlo_01:accepted",
+      "status": "sandbox_logged",
+      "attempts": 1,
+      "createdAt": "2026-12-24T12:54:09.778Z"
+    },
+    {
+      "id": "nlog_03",
+      "clinicId": "clinic_crescent",
+      "channel": "google_calendar",
+      "eventType": "calendar_event_create",
+      "recipient": "ali.raza@crescentmed.example",
+      "payloadSummary": "Failed to sync CMC-4103C — OAuth token expired",
+      "idempotencyKey": "apt_03:gcal_create",
+      "status": "failed",
+      "error": "OAuth refresh token expired (needs reconnection)",
+      "attempts": 3,
+      "createdAt": "2026-12-24T09:54:09.778Z"
+    }
+  ],
+  "audit_logs": [
+    {
+      "id": "aud_5811f4648e28",
+      "clinicId": "cln_67c603cbdffc",
+      "actorUserId": "usr_202e96009db6",
+      "actorName": "omer hameed",
+      "actorRole": "clinic_owner",
+      "action": "appointment.create",
+      "entityType": "appointment",
+      "entityId": "apt_f942bc62f2e9",
+      "details": "Booked SCX-6031EC for omer hameed with Dr. Nadia Ali on 2026-12-26 at 09:00 (receptionist).",
+      "createdAt": "2026-12-26T11:29:27.934Z"
+    },
+    {
+      "id": "aud_939353054291",
+      "clinicId": "cln_67c603cbdffc",
+      "actorUserId": "usr_202e96009db6",
+      "actorName": "omer hameed",
+      "actorRole": "clinic_owner",
+      "action": "clinic.update",
+      "entityType": "clinic",
+      "entityId": "cln_67c603cbdffc",
+      "details": "Updated settings and policies for shifa clinic.",
+      "createdAt": "2026-12-25T11:08:47.362Z"
+    },
+    {
+      "id": "aud_90dbdf19d1e2",
+      "clinicId": "cln_67c603cbdffc",
+      "actorUserId": "usr_202e96009db6",
+      "actorName": "omer hameed",
+      "actorRole": "clinic_owner",
+      "action": "clinic.update",
+      "entityType": "clinic",
+      "entityId": "cln_67c603cbdffc",
+      "details": "Updated settings and policies for shifa clinic.",
+      "createdAt": "2026-12-25T11:08:36.646Z"
+    },
+    {
+      "id": "aud_db47d871a520",
+      "clinicId": "cln_67c603cbdffc",
+      "actorUserId": "usr_202e96009db6",
+      "actorName": "omer hameed",
+      "actorRole": "clinic_owner",
+      "action": "clinic.update",
+      "entityType": "clinic",
+      "entityId": "cln_67c603cbdffc",
+      "details": "Updated settings and policies for shifa clinic.",
+      "createdAt": "2026-12-25T11:08:27.810Z"
+    },
+    {
+      "id": "aud_13f6f0e86112",
+      "clinicId": "cln_67c603cbdffc",
+      "actorUserId": "usr_202e96009db6",
+      "actorName": "omer hameed",
+      "actorRole": "clinic_owner",
+      "action": "clinic.update",
+      "entityType": "clinic",
+      "entityId": "cln_67c603cbdffc",
+      "details": "Updated settings and policies for shifa clinic.",
+      "createdAt": "2026-12-25T11:08:21.209Z"
+    },
+    {
+      "id": "aud_9f3d4df967d0",
+      "clinicId": "cln_67c603cbdffc",
+      "actorUserId": "usr_202e96009db6",
+      "actorName": "omer hameed",
+      "actorRole": "clinic_owner",
+      "action": "clinic.register",
+      "entityType": "clinic",
+      "entityId": "cln_67c603cbdffc",
+      "details": "Registered new clinic tenant: shifa clinic.",
+      "createdAt": "2026-12-25T11:08:08.524Z"
+    },
+    {
+      "id": "aud_01",
+      "clinicId": "clinic_crescent",
+      "actorUserId": "usr_cmc_reception",
+      "actorName": "Hina Tariq",
+      "actorRole": "receptionist",
+      "action": "conversation.takeover",
+      "entityType": "conversation",
+      "entityId": "conv_02",
+      "details": "Receptionist took over conversation from AI for billing confirmation.",
+      "createdAt": "2026-12-24T14:39:09.778Z"
+    },
+    {
+      "id": "aud_02",
+      "clinicId": "clinic_crescent",
+      "actorUserId": "usr_cmc_owner",
+      "actorName": "Farhan Sheikh",
+      "actorRole": "clinic_owner",
+      "action": "appointment.waitlist_recovered",
+      "entityType": "appointment",
+      "entityId": "apt_05",
+      "details": "Recovered cancelled slot into CMC-4105E via waitlist offer wlo_01.",
+      "createdAt": "2026-12-24T12:54:09.778Z"
+    }
+  ],
+  "usage_records": [
+    {
+      "id": "usg_cmc",
+      "clinicId": "clinic_crescent",
+      "period": "2026-12",
+      "whatsappMessagesSent": 1285,
+      "aiTurnsProcessed": 943,
+      "appointmentsBooked": 187,
+      "slotsRecovered": 24,
+      "updatedAt": "2026-12-27T16:36:01.809Z"
+    },
+    {
+      "id": "usg_mhc",
+      "clinicId": "clinic_margalla",
+      "period": "2026-12",
+      "whatsappMessagesSent": 214,
+      "aiTurnsProcessed": 168,
+      "appointmentsBooked": 42,
+      "slotsRecovered": 5,
+      "updatedAt": "2026-12-24T14:54:09.776Z"
+    },
+    {
+      "id": "usg_7ecbc8312003",
+      "clinicId": "cln_67c603cbdffc",
+      "period": "2026-12",
+      "whatsappMessagesSent": 1,
+      "aiTurnsProcessed": 2,
+      "appointmentsBooked": 1,
+      "slotsRecovered": 0,
+      "updatedAt": "2026-12-26T11:29:27.934Z"
+    }
+  ],
+  "support_access_grants": []
+}
